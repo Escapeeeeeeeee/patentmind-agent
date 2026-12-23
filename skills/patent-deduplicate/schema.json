@@ -1,0 +1,21 @@
+{
+  "type": "function",
+  "function": {
+    "name": "patent_deduplicate",
+    "description": "检查已入库专利的原件、权利要求校验值、同号版本和同族关联。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "doc_id": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "当前项目中的资料 ID"
+        }
+      },
+      "required": [
+        "doc_id"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

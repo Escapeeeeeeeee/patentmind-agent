@@ -1,0 +1,28 @@
+{
+  "type": "function",
+  "function": {
+    "name": "patent_analyze",
+    "description": "在已有专利分析话题里解释技术问题、创新点、权利要求结构和证据缺口。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "topic_id": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "当前项目中的话题 ID"
+        },
+        "prompt": {
+          "type": "string",
+          "description": "用户本轮的具体问题",
+          "minLength": 1,
+          "maxLength": 500000
+        }
+      },
+      "required": [
+        "topic_id",
+        "prompt"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "function",
+  "function": {
+    "name": "patent_ocr",
+    "description": "识别专利 PDF 中无可用文本层的扫描页，并标出 OCR 待核验页面。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "upload": {
+          "type": "string",
+          "description": "宿主分配的文件令牌",
+          "minLength": 1,
+          "maxLength": 96,
+          "pattern": "^[A-Za-z0-9_-]+$"
+        }
+      },
+      "required": [
+        "upload"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

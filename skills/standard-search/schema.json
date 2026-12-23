@@ -1,0 +1,22 @@
+{
+  "type": "function",
+  "function": {
+    "name": "standard_search",
+    "description": "检索法规、技术标准及适用地区的官方发布资料，辅助解释核查要求。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "description": "适用地区、标准名称或法规关键词",
+          "minLength": 1,
+          "maxLength": 100
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

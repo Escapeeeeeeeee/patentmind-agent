@@ -1,0 +1,21 @@
+{
+  "type": "function",
+  "function": {
+    "name": "patent_normalize",
+    "description": "统一已入库专利的公开号表示，复算文本校验值和派生索引，供核对。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "doc_id": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "当前项目中的资料 ID"
+        }
+      },
+      "required": [
+        "doc_id"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

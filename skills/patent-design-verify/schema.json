@@ -1,0 +1,22 @@
+{
+  "type": "function",
+  "function": {
+    "name": "patent_design_verify",
+    "description": "仅供比对内部对既有设计候选逐一补检并复核原风险点、残余风险及适用标准。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "index": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2,
+          "description": "本轮候选的零基序号"
+        }
+      },
+      "required": [
+        "index"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "type": "function",
+  "function": {
+    "name": "patent_report_export",
+    "description": "把用户选定话题的消息记录和相关专利原文导出为本地报告。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "topic_id": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "当前项目中的话题 ID"
+        },
+        "format": {
+          "type": "string",
+          "enum": [
+            "docx",
+            "xlsx",
+            "pdf",
+            "md",
+            "json"
+          ]
+        }
+      },
+      "required": [
+        "topic_id",
+        "format"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

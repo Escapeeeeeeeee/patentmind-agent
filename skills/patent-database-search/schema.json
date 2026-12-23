@@ -1,0 +1,22 @@
+{
+  "type": "function",
+  "function": {
+    "name": "patent_database_search",
+    "description": "按专利号、公司名称或技术关键词查询已入库的专利，适合在联网补检前收集证据。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "description": "检索短语、公开号或申请人，不包含整段文献与私密信息",
+          "minLength": 1,
+          "maxLength": 100
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

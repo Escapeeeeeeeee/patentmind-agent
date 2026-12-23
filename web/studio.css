@@ -1,0 +1,114 @@
+[hidden] {
+  display: none !important;
+}
+.contextbar {
+  gap: 6px;
+  margin-bottom: 9px;
+}
+.contextbar select {
+  height: 31px;
+  max-width: 166px;
+  padding: 3px 6px;
+  font-size: 12px;
+  border: 1px solid var(--line);
+  background: var(--white);
+}
+#model {
+  font-weight: 600;
+  color: var(--accent);
+}
+#aiCount {
+  width: 58px;
+}
+.contextbar .countBox {
+  font-size: 12px;
+}
+.contextbar .countBox input {
+  font-size: 13px;
+}
+.importChoice {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 13px 0 4px;
+}
+.trace {
+  margin: 8px 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.65;
+}
+.trace summary {
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+.trace.running summary {
+  color: var(--accent);
+  font-weight: 600;
+}
+.trace pre {
+  max-height: 190px;
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding: 12px;
+  margin: 6px 0;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--bg);
+  font: inherit;
+}
+.msg.assistant .content {
+  overflow-wrap: anywhere;
+}
+#chips {
+  max-height: 76px;
+  overflow: auto;
+}
+#chips .number {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.welcome .prompts {
+  display: grid;
+  gap: 4px;
+  text-align: left;
+}
+.welcome .prompts button {
+  white-space: normal;
+  text-align: left;
+  justify-content: flex-start;
+  height: auto;
+  min-height: 30px;
+}
+@media (max-width: 1180px) {
+  #compose {
+    padding: 5px 3% 10px;
+  }
+  .contextbar select {
+    max-width: 140px;
+  }
+  .contextbar {
+    gap: 4px;
+  }
+  .subline small:last-child {
+    display: none;
+  }
+}
+@media (max-height: 740px) {
+  .composer textarea {
+    min-height: 40px;
+    height: 48px;
+  }
+  .welcome .prompts {
+    gap: 0;
+  }
+  .welcome h2 {
+    margin: 0;
+  }
+  .welcome {
+    padding: 8px;
+  }
+}

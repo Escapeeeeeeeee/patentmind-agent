@@ -1,0 +1,13 @@
+{
+  "type": "function",
+  "function": {
+    "name": "patent_usage_statistics",
+    "description": "按日期和模型读取本地计费记录，用于核对输入、缓存、输出和检索费用。",
+    "parameters": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    }
+  }
+}

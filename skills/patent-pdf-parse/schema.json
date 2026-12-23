@@ -1,0 +1,23 @@
+{
+  "type": "function",
+  "function": {
+    "name": "patent_pdf_parse",
+    "description": "提取用户已提交的 PDF 的著录信息、摘要、权利要求与页码，供导入前核对。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "upload": {
+          "type": "string",
+          "description": "宿主分配的文件令牌",
+          "minLength": 1,
+          "maxLength": 96,
+          "pattern": "^[A-Za-z0-9_-]+$"
+        }
+      },
+      "required": [
+        "upload"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

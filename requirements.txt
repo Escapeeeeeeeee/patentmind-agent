@@ -1,0 +1,20 @@
+# Python 3.11. Runtime dependencies only. The desktop window uses Windows WebView2.
+pywebview==6.2.1; sys_platform == "win32"
+
+# HTTP, HTML, PDF and OCR
+requests==2.34.2
+beautifulsoup4==4.15.0
+pypdfium2==5.15.2
+rapidocr-onnxruntime==1.4.4
+jieba==0.42.1
+
+# Local embeddings. No model weights are distributed with this repository.
+numpy==2.4.6
+onnxruntime==1.32.0
+tokenizers==1.0.0
+
+# Reports
+markdown-it-py==4.4.0
+python-docx==1.2.0
+openpyxl==3.1.5
+reportlab==4.5.1

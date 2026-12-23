@@ -1,0 +1,31 @@
+{
+  "type": "function",
+  "function": {
+    "name": "patent_library_review",
+    "description": "审查专利库统计、重复版本、分类与清理候选，仅提供预览。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "stats",
+            "duplicates",
+            "classify",
+            "audit",
+            "cleanup",
+            "trash_list"
+          ]
+        },
+        "query": {
+          "type": "string",
+          "maxLength": 100
+        }
+      },
+      "required": [
+        "action"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

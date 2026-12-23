@@ -1,0 +1,27 @@
+{
+  "type": "function",
+  "function": {
+    "name": "patent_claim_chart",
+    "description": "按原文编号和引用关系并排列出选定专利，方便人工比对必要特征。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "doc_ids": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "当前项目中的资料 ID"
+          },
+          "minItems": 2,
+          "maxItems": 100,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "doc_ids"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "function",
+  "function": {
+    "name": "patent_claim_extract",
+    "description": "按文献 ID 读取未改写的权利要求文本、原件位置和引用关系提示。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "doc_id": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "当前项目中的资料 ID"
+        }
+      },
+      "required": [
+        "doc_id"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "function",
+  "function": {
+    "name": "web_search",
+    "description": "按明确的公开关键词搜索普通网页，不能作为专利权利要求来源。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "maxLength": 100
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

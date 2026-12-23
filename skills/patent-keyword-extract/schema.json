@@ -1,0 +1,22 @@
+{
+  "type": "function",
+  "function": {
+    "name": "patent_keyword_extract",
+    "description": "从技术说明、标题或权利要求中提取适合本地和在线检索的短词。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "description": "本地提取关键词的授权文本",
+          "minLength": 1,
+          "maxLength": 500000
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

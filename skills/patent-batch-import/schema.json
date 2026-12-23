@@ -1,0 +1,29 @@
+{
+  "type": "function",
+  "function": {
+    "name": "patent_batch_import",
+    "description": "把用户明确选择的专利 PDF、文本、网页快照或 Google Patents 导出表批量存入项目。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "uploads": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "description": "宿主分配的文件令牌",
+            "minLength": 1,
+            "maxLength": 96,
+            "pattern": "^[A-Za-z0-9_-]+$"
+          },
+          "minItems": 1,
+          "maxItems": 100,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "uploads"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

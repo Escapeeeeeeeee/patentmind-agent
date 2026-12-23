@@ -1,0 +1,37 @@
+{
+  "type": "function",
+  "function": {
+    "name": "patent_evidence_verify",
+    "description": "在指定专利的原始字段中逐字定位一段引文，检查权利要求校验值与 OCR 状态。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "doc_id": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "当前项目中的资料 ID"
+        },
+        "field": {
+          "type": "string",
+          "enum": [
+            "claims",
+            "abstract",
+            "description"
+          ]
+        },
+        "quote": {
+          "type": "string",
+          "description": "需要逐字核查的原始引文",
+          "minLength": 1,
+          "maxLength": 32000
+        }
+      },
+      "required": [
+        "doc_id",
+        "field",
+        "quote"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

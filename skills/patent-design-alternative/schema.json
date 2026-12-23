@@ -1,0 +1,13 @@
+{
+  "type": "function",
+  "function": {
+    "name": "patent_design_alternative",
+    "description": "仅在专利比对核实具体冲突点后拟定低成本、稳妥降险或创新设计候选。",
+    "parameters": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    }
+  }
+}

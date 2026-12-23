@@ -1,0 +1,28 @@
+{
+  "type": "function",
+  "function": {
+    "name": "patent_risk_assess",
+    "description": "针对已有的产品描述与专利资料，在比对话题中筛查技术重合及待核实风险。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "topic_id": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "当前项目中的话题 ID"
+        },
+        "prompt": {
+          "type": "string",
+          "description": "用户本轮的具体问题",
+          "minLength": 1,
+          "maxLength": 500000
+        }
+      },
+      "required": [
+        "topic_id",
+        "prompt"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

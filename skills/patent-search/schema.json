@@ -1,0 +1,22 @@
+{
+  "type": "function",
+  "function": {
+    "name": "patent_search",
+    "description": "按关键词、申请人或公开号在 Google Patents 补检专利文献。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "description": "检索短语、公开号或申请人，不包含整段文献与私密信息",
+          "minLength": 1,
+          "maxLength": 100
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

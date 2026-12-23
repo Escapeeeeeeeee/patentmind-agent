@@ -1,0 +1,22 @@
+{
+  "type": "function",
+  "function": {
+    "name": "patent_semantic_search",
+    "description": "使用本地多语言向量检索意思相近的专利，可为中英文表达不同的技术查询补充候选。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "description": "短技术描述",
+          "minLength": 1,
+          "maxLength": 2000
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

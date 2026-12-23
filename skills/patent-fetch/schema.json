@@ -1,0 +1,23 @@
+{
+  "type": "function",
+  "function": {
+    "name": "patent_fetch",
+    "description": "按完整公开号读取一份 Google Patents 专利详情及可用的原语种权利要求。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "number": {
+          "type": "string",
+          "description": "含国家及文献种类码的规范公开号",
+          "minLength": 1,
+          "maxLength": 28,
+          "pattern": "^[A-Z]{2}(RE|PP|[A-Z])?[0-9]{3,15}[A-Z][0-9]{0,2}$"
+        }
+      },
+      "required": [
+        "number"
+      ],
+      "additionalProperties": false
+    }
+  }
+}
